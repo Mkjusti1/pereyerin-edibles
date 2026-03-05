@@ -49,7 +49,7 @@ export default function Home() {
 
   const handleAddToCart = (e: React.MouseEvent, product: Product) => {
     e.preventDefault();
-    addToCart(product);
+    addToCart({ ...product, quantity: 1 });
     alert(`${product.name} added to cart!`);
   };
 
