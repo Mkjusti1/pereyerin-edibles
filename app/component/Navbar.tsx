@@ -63,7 +63,7 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Mobile Menu Dropdown */}
+          {/* Mobile Menu Dropdown - ONLY CUSTOMER LINKS */}
           {mobileMenuOpen && (
             <div className='py-2 space-y-1 bg-[#5A3F36] border-t border-[#7A5F56]'>
               <Link
@@ -79,20 +79,6 @@ export default function Navbar() {
                 className='block py-3 px-4 hover:bg-[#7A5F56] transition-colors'
               >
                 Contact
-              </Link>
-              <Link
-                href='/admin/login'
-                onClick={() => setMobileMenuOpen(false)}
-                className='block py-3 px-4 hover:bg-[#7A5F56] transition-colors'
-              >
-                Admin Login
-              </Link>
-              <Link
-                href='/sales-rep/login'
-                onClick={() => setMobileMenuOpen(false)}
-                className='block py-3 px-4 hover:bg-[#7A5F56] transition-colors'
-              >
-                Sales Rep Login
               </Link>
             </div>
           )}
@@ -113,6 +99,7 @@ export default function Navbar() {
               🎂 Pereyerin Edibles
             </Link>
 
+            {/* Desktop Navigation - ONLY CUSTOMER LINKS */}
             <div className='flex items-center space-x-6'>
               <Link
                 href='/#products'
@@ -125,18 +112,6 @@ export default function Navbar() {
                 className='hover:text-[#E8D9C4] transition-colors font-semibold'
               >
                 Contact
-              </Link>
-              <Link
-                href='/admin/login'
-                className='hover:text-[#E8D9C4] transition-colors font-semibold'
-              >
-                Admin
-              </Link>
-              <Link
-                href='/sales-rep/login'
-                className='hover:text-[#E8D9C4] transition-colors font-semibold'
-              >
-                Sales Rep
               </Link>
               <Link
                 href='/cart'
