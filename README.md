@@ -249,9 +249,47 @@ pereyerin-edibles/
 └── public/
     └── images/                    # Static assets
 
-🧪 Testing
-Test Credentials
-Payment Testing (Paystack Test Mode)
+---
+
+## 🔐 Demo Access
+
+This project includes three separate user portals:
+
+### 🛍️ Customer Portal
+**Public Access:** https://pereyerin-edibles.vercel.app
+
+Browse products, add to cart, and complete checkout with test payment.
+
+### 👨‍💼 Admin Dashboard
+**URL:** https://pereyerin-edibles.vercel.app/admin/login
+
+**Demo Credentials:**
+- Email: `admin@pereyerin.com`
+- Password: `admin123` (or your actual password)
+
+**Features:**
+- Product management (Add, Edit, Delete)
+- Order tracking and management
+- Sales analytics dashboard
+- Sales rep management
+- Account settings
+
+### 👥 Sales Rep Portal
+**URL:** https://pereyerin-edibles.vercel.app/sales-rep/login
+
+**Demo Credentials:**
+- Email: `john@pereyerin.com`
+- Password: `salesrep123` (or your actual password)
+
+**Features:**
+- Personal sales dashboard
+- Record field sales
+- Commission tracking
+- Sales history
+
+### 💳 Test Payment Credentials
+
+Use these test card details in checkout (Paystack test mode):
 
 Card Number: 4084 0840 8408 4081
 Expiry: 01/25
